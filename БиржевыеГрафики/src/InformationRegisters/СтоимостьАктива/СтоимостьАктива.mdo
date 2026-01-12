@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="60263ab5-b12d-449a-b1f1-d43eaf8138d4">
+  <producedTypes>
+    <selectionType typeId="7101ba4b-8c08-4f7c-a96b-44a856b9f866" valueTypeId="d47c5f04-9b80-4cb2-aa80-4387c34854ce"/>
+    <listType typeId="68d8125b-8d73-48e3-b163-7c83bc2a3b0b" valueTypeId="36a7b29a-bc6f-43db-8b07-4a2a5077169e"/>
+    <managerType typeId="9bdc5e79-c615-43ca-97d7-9dd3a72dcbe6" valueTypeId="2d31eca9-3e4c-43c8-903b-5e1f145ed695"/>
+    <recordSetType typeId="53f7dd1f-e6f1-4cd9-b74a-58cb61161f1f" valueTypeId="484ea98a-6439-4758-80a9-fa8f9b906384"/>
+    <recordKeyType typeId="97710930-a565-47cc-bb5b-32e0c2f35d5d" valueTypeId="f04a43c0-9e68-4a13-902f-b68d94251802"/>
+    <recordType typeId="02d331ad-c854-455f-bd6b-58ca83d9d1b9" valueTypeId="6bf1ad74-ba8e-4579-8b79-e0df3e42a68d"/>
+    <recordManagerType typeId="fa2c4199-4b5d-45fc-bbde-e7524eb38f80" valueTypeId="21323708-4167-43fb-8b04-c9336304863b"/>
+  </producedTypes>
+  <name>СтоимостьАктива</name>
+  <synonym>
+    <key>ru</key>
+    <value>Стоимость актива</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="4f376360-1ff2-4f5e-9a29-297b7847159f">
+    <name>Стоимость</name>
+    <synonym>
+      <key>ru</key>
+      <value>Стоимость</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>4</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="f4b6858a-e796-44fa-bdc0-c144c46dbf35">
+    <name>Актив</name>
+    <synonym>
+      <key>ru</key>
+      <value>Актив</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Актив</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="d8536106-7aa4-4f3a-a6a5-2176f8697229">
+    <name>Валюта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Валюта</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Валюта</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

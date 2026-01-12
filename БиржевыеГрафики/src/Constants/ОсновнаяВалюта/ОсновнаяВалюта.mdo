@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d6dac1d4-af7c-4ef7-a438-4dc2895ed6fe">
+  <producedTypes>
+    <managerType typeId="828131a2-7fdf-4b46-ba5c-f766ca0437ee" valueTypeId="97783894-3e20-4b9d-8539-84aec3211f28"/>
+    <valueManagerType typeId="210d9301-c930-45cb-833b-6f2464c017ea" valueTypeId="3065b786-3a90-4fbd-b48f-ebaf1be4ae91"/>
+    <valueKeyType typeId="4626fae1-46db-4e0c-bc9c-89a26b1455bc" valueTypeId="1323ee97-c788-4de8-b3b1-4ced1a0f5b24"/>
+  </producedTypes>
+  <name>ОсновнаяВалюта</name>
+  <synonym>
+    <key>ru</key>
+    <value>Основная валюта</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>10</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

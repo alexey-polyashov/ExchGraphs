@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e3a46cad-a25b-4c56-92f6-0dbca1caf859">
+  <producedTypes>
+    <selectionType typeId="7c3d7655-62c4-484e-a5a0-e5a7f8aa3352" valueTypeId="11205e86-8110-4aa6-9d1a-476a50743d4d"/>
+    <listType typeId="65218e21-72e0-4353-a349-f3a9f60a1bdf" valueTypeId="2b61683e-a67d-4e6a-804d-ab9eac82f400"/>
+    <managerType typeId="3a88b1f7-e49b-4665-97f9-14417cb1cf3c" valueTypeId="30938110-a18b-40d0-b2c8-6cdcc3178783"/>
+    <recordSetType typeId="e3e8cc0b-6fde-4f51-8462-1ee53cb07bc7" valueTypeId="69d11c88-ff03-4a06-8365-53d3725d32f5"/>
+    <recordKeyType typeId="c4694034-d42b-441c-9b71-ae197d8aa0a7" valueTypeId="00bf445f-e33b-40af-be14-d944e3480c48"/>
+    <recordType typeId="4dddf64b-7e0c-44de-8b78-be37e5ec5d41" valueTypeId="d5f80673-e524-4cd0-9e12-14d528a9d3c8"/>
+    <recordManagerType typeId="bbf0b85e-3757-42ea-906c-9248af90fccf" valueTypeId="f69f4011-514e-4466-b91b-29850783c549"/>
+  </producedTypes>
+  <name>КурсыВалют</name>
+  <synonym>
+    <key>ru</key>
+    <value>Курсы валют</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="a3c3e952-14e7-4893-aa3d-d0fc84934605">
+    <name>Стоимость</name>
+    <synonym>
+      <key>ru</key>
+      <value>Стоимость</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>4</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="88017843-5696-409f-b375-8feaef07f067">
+    <name>Кратность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кратность</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>4</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="e6041754-033f-4ef7-8748-d4d133dfbf8e">
+    <name>Валюта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Валюта</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Валюта</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

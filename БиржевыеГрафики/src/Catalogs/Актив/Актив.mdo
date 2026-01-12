@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4ec3c11a-1b2a-4710-958b-a7f4014f9a04">
+  <producedTypes>
+    <objectType typeId="f268591a-d4c0-40de-a4a5-87e1b883605e" valueTypeId="48aa429f-55f6-4883-8214-742e42b8ed95"/>
+    <refType typeId="434a218f-eae7-4049-8850-8bc3ac0cf227" valueTypeId="05689edc-2930-4f3e-8d95-24c1342ac11a"/>
+    <selectionType typeId="ab4523fc-511c-425c-aa97-701770fceea5" valueTypeId="f83bf364-ad46-4b24-bd1c-0861538d7c3b"/>
+    <listType typeId="e1a7f4f1-080c-4b41-b2c5-cca1a67ce053" valueTypeId="181752ce-0a5a-470d-84ce-b696220851a2"/>
+    <managerType typeId="2430793b-9ca1-4725-a70c-e16fe8dcd55d" valueTypeId="289ded02-7a17-4681-808c-911342ce3c75"/>
+  </producedTypes>
+  <name>Актив</name>
+  <synonym>
+    <key>ru</key>
+    <value>Актив</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Актив.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Актив.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>12</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="2ddf32ed-dae3-4046-8a78-33997a0152f4">
+    <name>ISIN</name>
+    <synonym>
+      <key>ru</key>
+      <value>ISIN</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>12</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="2953a4b1-65fb-4ae1-ae14-ec6d0677baf1">
+    <name>ПолноеНаименование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Полное наименование</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>
