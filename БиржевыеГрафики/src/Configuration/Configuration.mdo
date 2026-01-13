@@ -41,6 +41,7 @@
   </languages>
   <subsystems>Subsystem.Активы</subsystems>
   <roles>Role.ПолныеПрава</roles>
+  <commonModules>CommonModule.ОбщийМодуль</commonModules>
   <constants>Constant.ОсновнаяВалюта</constants>
   <catalogs>Catalog.Актив</catalogs>
   <catalogs>Catalog.Валюта</catalogs>
